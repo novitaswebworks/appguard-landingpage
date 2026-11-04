@@ -3,7 +3,7 @@
 > The official landing page and distribution hub for **AppGuard** — Biometric App Lock & Hardware-Accelerated Privacy Vault for macOS, Windows & Linux.
 
 [![Live Site](https://img.shields.io/badge/live-appguard.novitasweb.works-emerald.svg)](https://appguard.novitasweb.works)
-[![Version](https://img.shields.io/badge/release-v0.6.0-blue.svg)](https://github.com/novitaswebworks/appguard/releases)
+[![Version](https://img.shields.io/badge/release-v0.8.0-blue.svg)](https://github.com/novitaswebworks/appguard/releases)
 [![Next.js](https://img.shields.io/badge/Next.js-16%20(Turbopack)-black.svg)](https://nextjs.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-38bdf8.svg)](https://tailwindcss.com/)
 [![Deployment](https://img.shields.io/badge/deploy-Vercel-black.svg)](https://vercel.com/)

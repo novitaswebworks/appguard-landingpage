@@ -622,7 +622,7 @@ export default function HomePage() {
             <details className="faq-item">
               <summary className="faq-summary">Does unlocking an app interrupt my workflow with the main dashboard?</summary>
               <div className="faq-body">
-                No. In v0.6.0+, AppGuard launches a discrete <strong>compact floating auth window</strong> directly above the intercepted app. You authenticate via fingerprint, face, or PIN in under 5 seconds, and the floating panel immediately dismisses itself—your main dashboard remains completely hidden in the background tray.
+                No. In v{VERSION}+, AppGuard launches a discrete <strong>compact floating auth window</strong> directly above the intercepted app. You authenticate via fingerprint, face, or PIN in under 5 seconds, and the floating panel immediately dismisses itself—your main dashboard remains completely hidden in the background tray.
               </div>
             </details>
             <details className="faq-item">
